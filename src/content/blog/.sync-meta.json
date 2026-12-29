@@ -1,5 +1,5 @@
 {
-  "lastSyncTime": "2026-12-29T01:18:32.462Z",
+  "lastSyncTime": "2026-12-29T01:43:34.920Z",
   "issues": {
     "1": {
       "updatedAt": "2026-11-17T11:09:35Z",
@@ -28,6 +28,10 @@
     "7": {
       "updatedAt": "2026-12-29T01:18:04Z",
       "filename": "2026-12-29-0007-老牌vps落地加nat鸡中转才是最终养老方案.md"
+    },
+    "8": {
+      "updatedAt": "2026-12-29T01:43:07Z",
+      "filename": "2026-12-29-0008-throne-for-androidwireguard-masque-免流代理.md"
     }
   }
 }
