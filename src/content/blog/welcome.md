@@ -1,15 +1,29 @@
 ---
-title: "Hello Issue Blog"
-description: "This starter post is safe to delete after your first issue sync."
+title: "关于"
+description: ""
 pubDate: 2026-06-27
 tags: ["intro"]
 draft: false
 ---
 
-Write posts as GitHub Issues with the `blog` label, then run:
+山不在高，有仙则名。
 
-```bash
-npm run sync:issues
-```
+水不在深，有龙则灵。
 
-The sync action will convert matching open issues into Markdown files under `src/content/blog/`.
+
+斯是陋室，惟吾德馨。  
+
+
+苔痕上阶绿，草色入帘青。
+
+谈笑有鸿儒，往来无白丁。
+
+
+可以调素琴，阅金经。
+
+无丝竹之乱耳，无案牍之劳形。
+
+
+南阳诸葛庐，西蜀子云亭。
+
+孔子云：何陋之有？
